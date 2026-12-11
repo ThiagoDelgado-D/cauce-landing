@@ -14,16 +14,16 @@
     "budget": "node scripts/check-budgets.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^5.3.0",
-    "@fontsource/ibm-plex-sans": "^5.3.0",
-    "@fontsource/jetbrains-mono": "^5.3.0",
-    "astro": "^7.4.5",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "astro": "^7.4.14",
     "three": "^0.187.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/three": "^0.187.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3"
   }
